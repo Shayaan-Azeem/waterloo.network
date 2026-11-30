@@ -758,6 +758,21 @@ export const members: Member[] = [
     linkedin: "https://linkedin.com/in/nicholaskim17",
     connections: ["justin-wu", "casper-dong","austin-jian",],
   },
+  {
+    id: "evan-yang",
+    name: "Evan Yang",
+    website: "https://evanzyang.ca",
+    program: "Systems Design Engineering",
+    // options: engineering, design, product, growth, ai/ml, research, hardware, quant, software, finance, vc
+    roles: ["engineering", "design", "ai/ml", "software"],
+    // options: fintech, ai, climate, healthcare, edtech, marketplaces, robotics, defense, hard tech, saas, consumer, creator tools
+    verticals: ["ai"],
+    profilePic: "/photos/evan-yang.jpg",
+    instagram: "https://www.instagram.com/evanzyangg/",
+    twitter: "https://x.com/evanzyangg",
+    linkedin: "https://www.linkedin.com/in/evanzyang/",
+    connections: ["justin-wu", "austin-jian", "ricky-tang", "matthew-petersen"],
+  },
   // ADD YOUR ENTRY ABOVE THIS LINE
   // ============================================
 ];
