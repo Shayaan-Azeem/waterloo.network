@@ -758,6 +758,16 @@ export const members: Member[] = [
     linkedin: "https://linkedin.com/in/nicholaskim17",
     connections: ["justin-wu", "casper-dong","austin-jian",],
   },
+  {
+    id: "ved-agwekar",
+    name: "Ved Agwekar",
+    website: "https://vedagwekar.com",
+    program: "Mathematics",
+    year: "2031",
+    profilePic: "/photos/ved-agwekar.jpg",
+    twitter: "https://x.com/vedagwekar",
+    linkedin: "https://www.linkedin.com/in/vedagwekar",
+  },
   // ADD YOUR ENTRY ABOVE THIS LINE
   // ============================================
 ];
