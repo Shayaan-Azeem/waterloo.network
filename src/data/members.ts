@@ -758,6 +758,21 @@ export const members: Member[] = [
     linkedin: "https://linkedin.com/in/nicholaskim17",
     connections: ["justin-wu", "casper-dong","austin-jian",],
   },
+  {
+    id: "ashwathram-prathap",
+    name: "Ashwathram Prathap",
+    website: "https://ashwathram.ca",
+    program: "Computer Science",
+    year: "2031",
+    // options: engineering, design, product, growth, ai/ml, research, hardware, quant, software, finance, vc
+    roles: ["software", "ai/ml", "finance"],
+    // options: fintech, ai, climate, healthcare, edtech, marketplaces, robotics, defense, hard tech, saas, consumer, creator tools
+    verticals: ["ai", "fintech"],
+    profilePic: "/photos/ashwathram-prathap.jpg",
+    twitter: "https://x.com/ashwaprathap",
+    linkedin: "https://linkedin.com/in/ashwathram-prathap",
+    connections: [],
+  },
   // ADD YOUR ENTRY ABOVE THIS LINE
   // ============================================
 ];
