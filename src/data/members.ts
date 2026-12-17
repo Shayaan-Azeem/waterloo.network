@@ -759,6 +759,21 @@ export const members: Member[] = [
     connections: ["shayaan-azeem", "pranav-marthi", "avaansh-nanda", "muhib-waqar", "abdullah-rajput"],
   },
   {
+    id: "ashwathram-prathap",
+    name: "Ashwathram Prathap",
+    website: "https://ashwathram.ca",
+    program: "Computer Science",
+    year: "2031",
+    // options: engineering, design, product, growth, ai/ml, research, hardware, quant, software, finance, vc
+    roles: ["software", "ai/ml", "finance"],
+    // options: fintech, ai, climate, healthcare, edtech, marketplaces, robotics, defense, hard tech, saas, consumer, creator tools
+    verticals: ["ai", "fintech"],
+    profilePic: "/photos/ashwathram-prathap.jpg",
+    twitter: "https://x.com/ashwaprathap",
+    linkedin: "https://linkedin.com/in/ashwathram-prathap",
+    connections: [],
+  },
+  {
     id: "nicholas-kim",
     name: "Nicholas Kim",
     website: "https://nickkim.dev",
