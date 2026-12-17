@@ -95,6 +95,14 @@ export const members: Member[] = [
     linkedin: "https://www.linkedin.com/in/amaarshah/",
   },
   {
+    id: "justin-tingxuan-wang",
+    name: "Justin Tingxuan Wang",
+    website: "https://www.justintwx.me/",
+    profilePic: "/photos/justin-tingxuan-wang.jpg",
+    connections: [],
+  },
+
+  {
     id: "peter-shao",
     name: "Peter Shao",
     website: "https://peteryhs.com",
@@ -765,6 +773,29 @@ export const members: Member[] = [
     twitter: "https://x.com/nkimmer_17",
     linkedin: "https://linkedin.com/in/nicholaskim17",
     connections: ["justin-wu", "casper-dong","austin-jian",],
+  },
+  {
+    id: "rohan-katreddy",
+    name: "Rohan Katreddy",
+    website: "https://rohan.tech",
+    program: "Computer Science",
+    year: "2028",
+    roles: ["engineering", "ai/ml", "hardware", "research", "software"],
+    verticals: ["ai", "robotics", "hard tech", "defense"],
+    profilePic: "/photos/rohan-katreddy.jpg",
+    twitter: "https://x.com/rohan_katreddy",
+    linkedin: "https://www.linkedin.com/in/rohankatreddy/",
+    connections: ["shayaan-azeem", "jalen-cheng", "victor-huang"],
+  },
+  {
+    id: "dylan-rolfe",
+    name: "Dylan Rolfe",
+    website: "https://dylanrolfe.ca",
+    program: "Mechatronics Engineering",
+    year: "2031",
+    profilePic: "/photos/dylan-rolfe.jpg",
+    linkedin: "https://linkedin.com/in/dylanrolfe",
+    connections: [],
   },
   // ADD YOUR ENTRY ABOVE THIS LINE
   // ============================================
