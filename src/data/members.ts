@@ -743,6 +743,21 @@ export const members: Member[] = [
     connections: ["shayaan-azeem", "pranav-marthi", "avaansh-nanda", "muhib-waqar", "abdullah-rajput"],
   },
   {
+    id: "ashwathram-prathap",
+    name: "Ashwathram Prathap",
+    website: "https://ashwathram.ca",
+    program: "Computer Science",
+    year: "2031",
+    // options: engineering, design, product, growth, ai/ml, research, hardware, quant, software, finance, vc
+    roles: ["software", "ai/ml", "finance"],
+    // options: fintech, ai, climate, healthcare, edtech, marketplaces, robotics, defense, hard tech, saas, consumer, creator tools
+    verticals: ["ai", "fintech"],
+    profilePic: "/photos/ashwathram-prathap.jpg",
+    twitter: "https://x.com/ashwaprathap",
+    linkedin: "https://linkedin.com/in/ashwathram-prathap",
+    connections: [],
+  },
+  {
     id: "nicholas-kim",
     name: "Nicholas Kim",
     website: "https://nickkim.dev",
@@ -759,19 +774,17 @@ export const members: Member[] = [
     connections: ["justin-wu", "casper-dong","austin-jian",],
   },
   {
-    id: "ashwathram-prathap",
-    name: "Ashwathram Prathap",
-    website: "https://ashwathram.ca",
+    id: "rohan-katreddy",
+    name: "Rohan Katreddy",
+    website: "https://rohan.tech",
     program: "Computer Science",
-    year: "2031",
-    // options: engineering, design, product, growth, ai/ml, research, hardware, quant, software, finance, vc
-    roles: ["software", "ai/ml", "finance"],
-    // options: fintech, ai, climate, healthcare, edtech, marketplaces, robotics, defense, hard tech, saas, consumer, creator tools
-    verticals: ["ai", "fintech"],
-    profilePic: "/photos/ashwathram-prathap.jpg",
-    twitter: "https://x.com/ashwaprathap",
-    linkedin: "https://linkedin.com/in/ashwathram-prathap",
-    connections: [],
+    year: "2028",
+    roles: ["engineering", "ai/ml", "hardware", "research", "software"],
+    verticals: ["ai", "robotics", "hard tech", "defense"],
+    profilePic: "/photos/rohan-katreddy.jpg",
+    twitter: "https://x.com/rohan_katreddy",
+    linkedin: "https://www.linkedin.com/in/rohankatreddy/",
+    connections: ["shayaan-azeem", "jalen-cheng", "victor-huang"],
   },
   // ADD YOUR ENTRY ABOVE THIS LINE
   // ============================================
