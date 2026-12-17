@@ -771,7 +771,6 @@ export const members: Member[] = [
     linkedin: "https://www.linkedin.com/in/rohankatreddy/",
     connections: ["shayaan-azeem", "jalen-cheng", "victor-huang"],
   },
-++ b/src/data/members.ts
   {
     id: "dylan-rolfe",
     name: "Dylan Rolfe",
