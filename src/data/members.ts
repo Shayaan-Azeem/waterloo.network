@@ -771,6 +771,16 @@ export const members: Member[] = [
     linkedin: "https://www.linkedin.com/in/rohankatreddy/",
     connections: ["shayaan-azeem", "jalen-cheng", "victor-huang"],
   },
+  {
+    id: "dylan-rolfe",
+    name: "Dylan Rolfe",
+    website: "https://dylanrolfe.ca",
+    program: "Mechatronics Engineering",
+    year: "2031",
+    profilePic: "/photos/dylan-rolfe.jpg",
+    linkedin: "https://linkedin.com/in/dylanrolfe",
+    connections: [],
+  },
   // ADD YOUR ENTRY ABOVE THIS LINE
   // ============================================
 ];
