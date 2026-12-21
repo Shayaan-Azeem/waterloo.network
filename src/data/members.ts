@@ -87,6 +87,14 @@ export const members: Member[] = [
   // ============================================
 
   {
+    id: "daniel-mace",
+    name: "Daniel Mace",
+    website: "https://danielmace.dev",
+    program: "Computer Science",
+    profilePic: "/photos/daniel-mace.jpg",
+  },
+
+  {
     id: "amaar-syed",
     name: "Amaar Syed",
     website: "https://amaarsy.com",
