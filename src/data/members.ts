@@ -827,6 +827,16 @@ export const members: Member[] = [
     linkedin: "https://linkedin.com/in/dylanrolfe",
     connections: [],
   },
+  {
+    id: "xirui-huang",
+    name: "Xirui Huang",
+    website: "https://www.xiruihuang.com",
+    program: "Systems Design Engineering",
+    profilePic: "/photos/xirui-huang.jpg",
+    twitter: "https://x.com/xrhuang10",
+    linkedin: "https://www.linkedin.com/in/xrhuang10/",
+    connections: [],
+  },
   // ADD YOUR ENTRY ABOVE THIS LINE
   // ============================================
 ];
