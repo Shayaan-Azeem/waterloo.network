@@ -827,6 +827,18 @@ export const members: Member[] = [
     linkedin: "https://linkedin.com/in/dylanrolfe",
     connections: [],
   },
+  {
+    id: "matthew-hamilton",
+    name: "Matthew Hamilton",
+    website: "https://matthewhamilton.dev",
+    program: "Systems Design Engineering",
+    roles: ["engineering", "software", "research"],
+    verticals: ["robotics", "ai"],
+    profilePic: "/photos/matthew-hamilton.jpg",
+    twitter: "https://x.com/mhamilton3141",
+    linkedin: "https://linkedin.com/in/matthewhamilton3141",
+    connections: [],
+  },
   // ADD YOUR ENTRY ABOVE THIS LINE
   // ============================================
 ];
